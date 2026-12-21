@@ -34,3 +34,9 @@ textarea{width:100%;height:160px}button{color:white;background:#075b83;border:no
 .family-links img{display:block;margin:1rem auto;width:100%;height:130px;object-fit:scale-down}
 .family-links p{margin:0;color:#253342}
 .family-links a:is(:hover,:focus-visible) h2{text-decoration:underline}
+.publications{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px}
+.publications a{font-size:1rem;line-height:1.5;text-decoration:none}
+.publications img{display:block;width:100%;height:210px;margin:0 auto 12px;object-fit:contain}
+.publications a:is(:hover,:focus-visible) span{text-decoration:underline}
+@media(max-width:799px){.publications{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:419px){.publications{grid-template-columns:1fr}}
