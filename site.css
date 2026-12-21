@@ -40,3 +40,6 @@ textarea{width:100%;height:160px}button{color:white;background:#075b83;border:no
 .publications a:is(:hover,:focus-visible) span{text-decoration:underline}
 @media(max-width:799px){.publications{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:419px){.publications{grid-template-columns:1fr}}
+.publications>div{min-width:0;font-size:1rem;line-height:1.5}
+.publications>div a{display:block}
+.publications p{margin:.5rem 0 0}
