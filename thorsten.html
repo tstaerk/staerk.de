@@ -4,82 +4,35 @@
 <title>thorsten</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 <nav><a href="staerk.html">Stärk</a><a href="prieros.html">Prieros</a><a href="thorsten.html">Thorsten</a><a href="thorsten/assembler_tutorial.html">Assembler</a><a href="thorsten/privacy.html">Privacy</a></nav><main>
 <header style="background-image:linear-gradient(#00172880,#00172899),url(media/20.webp)"><h1 id="h.uxe2mfc5igdt">Thorsten's virtual home</h1>
 </header>
-<section><iframe class="intro" title="Introduction" srcdoc="&lt;div class=&quot;console-container&quot;&gt;
-  &lt;span id=&quot;console-text&quot;&gt;&lt;/span&gt;&lt;span class=&quot;cursor&quot;&gt;_&lt;/span&gt;
-&lt;/div&gt;
-
-&lt;style&gt;
-  html, body {
-    margin: 0;
-    padding: 0;
-    background-color: transparent;
-    overflow: hidden; 
-  }
-  
-  .console-container {
-    color: #3c4043;              
-    font-family: &quot;Courier New&quot;, Courier, monospace; 
-    font-weight: normal; 
-    line-height: 1.6; 
-    word-break: break-word;
-    box-sizing: border-box;
-    
-    /* Set Desktop Size to exactly 24px */
-    font-size: 24px !important; 
-  }
-
-  /* Explicit Mobile Size Override for smartphones like Pixel 9 */
-  @media screen and (max-width: 600px) {
-    .console-container {
-      /* Keeps the text perfectly tiny and compact on mobile viewports */
-      font-size: 12px !important; 
-      line-height: 1.4 !important;
-    }
-  }
-
-  .cursor {
-    font-weight: normal;
-    color: #3c4043;              
-    margin-left: 2px;
-    animation: blink 1s infinite;
-  }
-
-  @keyframes blink {
-    0%, 49% { opacity: 1; }
-    50%, 100% { opacity: 0; }
-  }
-&lt;/style&gt;
-
-&lt;script&gt;
-  document.addEventListener(&quot;DOMContentLoaded&quot;, () =&gt; {
-    const textToType = &quot;Hello World, I am Thorsten, a computer enthusiast from Germany. I have two wonderful children, work for Google, was an open-source maintainer in the KDE project, and teach part-time at university of cooperative education. Below you find my fun projects.&quot;;
-    const textContainer = document.getElementById(&quot;console-text&quot;);
-    
-    let index = 0;
-    const typingSpeed = 35; 
-
-    function typeTargetText() {
-      if (index &lt; textToType.length) {
-        textContainer.textContent += textToType.charAt(index);
-        index++;
-        setTimeout(typeTargetText, typingSpeed);
+<section class="profile">
+  <a href="media/21.webp"><img src="media/21.webp" width="357" height="364" alt="Thorsten Stärk"></a>
+  <p id="console-text">Hello World, I am Thorsten, a computer enthusiast from Germany. I have two wonderful children, work for Google, was an open-source maintainer in the KDE project, and teach part-time at university of cooperative education. Below you find my fun projects.</p>
+</section>
+<script>
+  const greeting = document.getElementById('console-text');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('hasSeenConsoleAnimation')) {
+    sessionStorage.setItem('hasSeenConsoleAnimation', 'true');
+    const message = greeting.textContent;
+    const animated = document.createElement('span');
+    animated.setAttribute('aria-hidden', 'true');
+    greeting.classList.add('typing');
+    greeting.append(animated);
+    let count = 0;
+    function typeNext() {
+      animated.textContent = message.slice(0, ++count);
+      if (count < message.length) setTimeout(typeNext, 35);
+      else {
+        animated.remove();
+        greeting.classList.remove('typing');
       }
     }
-
-    if (!sessionStorage.getItem(&quot;hasSeenConsoleAnimation&quot;)) {
-      typeTargetText();
-      sessionStorage.setItem(&quot;hasSeenConsoleAnimation&quot;, &quot;true&quot;);
-    } else {
-      textContainer.textContent = textToType;
-    }
-  });
-&lt;/script&gt;"></iframe>
-<a href="media/21.webp"><img loading="lazy" src="media/21.webp" alt="media/21.webp"></a>
-</section>
+    typeNext();
+  }
+</script>
 <section><p>Publications</p>
 </section>
 <section><a href="https://play.google.com/store/books/author?id=Thorsten%20St%C3%A4rk"><img loading="lazy" src="media/22.webp" alt="play.google.com"></a>
