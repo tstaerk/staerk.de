@@ -45,3 +45,7 @@ textarea{width:100%;height:160px}button{color:white;background:#075b83;border:no
 .publications p{margin:.5rem 0 0}
 .tutorial-videos{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .tutorial-videos iframe{height:auto;aspect-ratio:16/9;min-width:0}
+.analytics-settings{margin:2rem auto;background:white;color:#075b83;text-decoration:underline;font-size:.9rem;cursor:pointer}
+.analytics-choice{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);z-index:10;width:min(92%,640px);max-height:90vh;overflow:auto;padding:1rem;background:white;border:1px solid #bccbd1;box-shadow:0 4px 24px #132f4933;font-size:1rem}
+.analytics-choice p{margin:0 0 .75rem}
+.analytics-choice button{display:inline-block;margin:.25rem;padding:.5rem 1rem;cursor:pointer}
